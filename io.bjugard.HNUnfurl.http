@@ -1,0 +1,15 @@
+@HostAddress = https://localhost:7044
+
+# @no-redirect
+GET {{HostAddress}}/item?id=44592113
+Accept: application/json
+User-Agent: slackbot
+
+###
+
+# @no-redirect
+GET {{HostAddress}}/unknownendpoint?id=44592113
+Accept: application/json
+User-Agent: slackbot
+
+###
